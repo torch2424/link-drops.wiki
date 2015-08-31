@@ -1,0 +1,3 @@
+I really like Bandcamp's pay your own price for albulms. Why don't we apply this for tech?
+
+I'm thinking of keeping link-dump opensource (Maybe since we are storing some personal info), but I would like to make personal accounts pay your own price, as in on the signup page, have a little section that defaults to zero, but allows people to donate a few bucks if they like the app. And also, leave a little donate button in the footer or something to keep the app "ad free", where if you want a public link dump, either shared (only those with link can view) or completely public (searchable on the web, be showcased to people, discoverable, etc...) with it's own url, we can charge 5-10 a year for a shared account
