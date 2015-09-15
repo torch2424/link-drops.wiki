@@ -1,6 +1,9 @@
-This is a list of providers we currently support:
+This is a list of providers we currently support. Done with native apis, unless stated otherwise:
 
-Bandcamp
-Youtube
-Vimeo
-Soundcloud
+Bandcamp (Through Embedly) - 
+
+Youtube (Through No Embed) - 
+
+Vimeo (Through No Embed) - 
+
+Soundcloud 
