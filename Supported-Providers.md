@@ -4,8 +4,17 @@ Youtube
 
 Amazon
 
-Vimeo
-
 Soundcloud
 
 Bandcamp (Through Embedly)
+
+Instagram
+
+Vine
+
+Vimeo
+
+Twitter - Direct Tweets Only
+
+Gist
+
