@@ -1,4 +1,4 @@
-This is a list of providers we currently support. Done with [NoEmbed](https://noembed.com/), unless stated otherwise. Also, we should allow users to suggest providers to us to look into:
+This is a list of providers we currently support. Done with [NoEmbed](https://noembed.com/), unless stated otherwise. Also, we should allow users to suggest providers to us to look into, issue #48:
 
 Youtube
 
