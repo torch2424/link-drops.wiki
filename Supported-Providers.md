@@ -1,5 +1,7 @@
 This is a list of providers we currently support. Done with [NoEmbed](https://noembed.com/), unless stated otherwise. Also, we should allow users to suggest providers to us to look into, issue #48:
 
+Images (.jpg, .png, .gif)
+
 Youtube
 
 Amazon
@@ -18,13 +20,15 @@ Twitter - Direct Tweets Only
 
 Gist
 
+Kickstarter
 
-**TO DO (Taken from embedly [PROVIDERS](http://embed.ly/providers) since it supports over 200 things. Can be referenced again as this is not all of them)**
+Spotify
 
 
-Imgur (No embed does not support well)
+**TO DO (Taken from embedly [PROVIDERS](http://embed.ly/providers) since it supports over 200 things. Can be referenced again as this is not all of them. Another good resource for finding providers is: [https://iframely.com/](https://iframely.com/))**
 
-Spotify (NoEmbed Does not support Well)
+
+Imgur (No embed does not support well, And native API isn't free)
 
 TinyPic
 
@@ -34,9 +38,7 @@ Gyfcat
 
 Tumblr
 
-Kickstarter
-
-Google Maps
+Google Maps (Can Become Paid if link drops like BLEEEWWWWW Up)
 
 FourSquare
 
@@ -60,4 +62,5 @@ IGN
 
 Last.FM
 
+Yelp (http://chrisawren.com/widgets/yelp/)
 
