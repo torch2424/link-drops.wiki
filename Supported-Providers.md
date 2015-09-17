@@ -20,9 +20,9 @@ Twitter - Direct Tweets Only
 
 Gist
 
-Kickstarter
+Kickstarter (Url Parsing)
 
-Spotify
+Spotify (Url Parsing)
 
 
 **TO DO (Taken from embedly [PROVIDERS](http://embed.ly/providers) since it supports over 200 things. Can be referenced again as this is not all of them. Another good resource for finding providers is: [https://iframely.com/](https://iframely.com/))**
