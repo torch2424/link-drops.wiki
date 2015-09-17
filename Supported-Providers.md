@@ -6,8 +6,6 @@ Amazon
 
 Soundcloud
 
-Bandcamp (Through Embedly)
-
 Instagram
 
 Vine
