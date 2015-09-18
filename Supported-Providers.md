@@ -10,7 +10,7 @@ Soundcloud
 
 Instagram
 
-Vine
+Vine (URL Parsing)
 
 Vimeo
 
