@@ -6,7 +6,7 @@ Youtube
 
 Amazon
 
-Soundcloud
+Soundcloud (Native Api)
 
 Instagram
 
